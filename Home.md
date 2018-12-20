@@ -1,5 +1,18 @@
 Welcome to the webbutveckling-projekt-2 wiki!
 
+2018-12-20
+Ändrade på mitt huvud skiss så att den blev mer simpel och använder ett meny system som huvud navigation.
+
+Vad gick bra?
+Att komma på en ny ide som jag tyckte om bättre än min förra. Att designa en cool meny.
+
+Vad gick mindre bra? 
+inte så mycket,känns som jag inte fick så mycket gjort då andra har börjat på riktiga hemsidan men skissen är ändå viktig
+
+Nästa gång? 
+ändra lite på layout på de andra sidorna som about, kontakt, och historia. Börja på faktiska hemsidan nästa gång
+
+
 2018-12-06
 Började med skisser i XD. Har valt färger,färgtema, generell form och layout. 
 
