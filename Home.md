@@ -1,4 +1,16 @@
 Welcome to the webbutveckling-projekt-2 wiki!
+## 2018-12-20
+Gjorde klart min skiss och började på min sida. Har lagt till gradient background och header med en meny ikon.
+
+### Vad gick bra?
+Att göra klart min skiss samt börja skriva hemsidan då den blev som jag ville.
+
+### Vad gick mindre bra? 
+tog lite långt tid att bli klar med skissen och ändra storleken på min meny ikon då jag gjorde den med material design icons
+
+### Nästa gång? 
+Fortsätta lägga till mer saker som på min skiss, Kanske göra en ny bild för granen.
+
 
 ## 2018-12-20
 Ändrade på mitt huvud skiss så att den blev mer simpel och använder ett meny system som huvud navigation.
