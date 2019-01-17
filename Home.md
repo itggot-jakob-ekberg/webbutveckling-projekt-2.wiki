@@ -1,4 +1,17 @@
 Welcome to the webbutveckling-projekt-2 wiki!
+
+## 2018-01-17
+Gjorde klart min skiss och började på min sida. Har lagt till gradient background och header med en meny ikon.
+
+### Vad gick bra?
+Hade glömt att göra mobil skiss och den gick snabbt att göra.
+
+### Vad gick mindre bra? 
+Jag kunde inte lägga min första låda i mitt grid så att den sattes där jag ville med hjälp av grid areas. Jag har fortfarande inte satt den där jag vill och vet ej heller varför.
+
+### Nästa gång? 
+Fortsätta skriva på min sida
+
 ## 2018-12-20
 Gjorde klart min skiss och började på min sida. Har lagt till gradient background och header med en meny ikon.
 
