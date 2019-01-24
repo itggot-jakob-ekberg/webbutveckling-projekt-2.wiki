@@ -1,5 +1,17 @@
 Welcome to the webbutveckling-projekt-2 wiki!
 ## 2018-01-23
+Lade till, linjerna till menyn som meny knapparna ska falla på, lade till transitions på allt samt transition delays så allt inte kommer samtidigt. Lade till första meny knappen.
+
+### Vad gick bra?
+Att fixa min meny med delay så den såg bra ut när man klickade på den.
+
+### Vad gick mindre bra? 
+Att ändra meny ikonen till ett kryss,men fick det att fungera tillslut. Samt att få background-image att faktiskt visa min bild. Men det visade sig att jag hade fel sökväg så det är också löst.
+
+### Nästa gång? 
+Lägga till mer sidor, mer meny knappar mm.
+
+## 2018-01-23
 Gjorde min meny så att den fungerar som den ska. Det är som en låda utanför skärmen och när man klickar på den delen man kan se så åker den ut så man ser hela. 
 
 ### Vad gick bra?
