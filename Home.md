@@ -1,4 +1,15 @@
 Welcome to the webbutveckling-projekt-2 wiki!
+## 2018-01-23
+Gjorde min meny så att den fungerar som den ska. Det är som en låda utanför skärmen och när man klickar på den delen man kan se så åker den ut så man ser hela. 
+
+### Vad gick bra?
+Att få den att fungera som jag ville. Kom också på varför min fyrkant inte lade sig där jag ville. Jag hade glömt en display. 
+
+### Vad gick mindre bra? 
+Att centrera min meny ikon.
+
+### Nästa gång? 
+Fortsätta skriva på min sida
 
 ## 2018-01-17
 Gjorde klart min skiss och började på min sida. Har lagt till gradient background och header med en meny ikon.
