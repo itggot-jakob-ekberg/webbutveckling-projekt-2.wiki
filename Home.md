@@ -1,4 +1,16 @@
 Welcome to the webbutveckling-projekt-2 wiki!
+## 2018-01-26
+Använt cubic bezier för att få meny alternativen att studsa när de faller ner på linjerna, lagt till history sidan och about sidan, lagt till textrutorna som ska vara på history och about, ändrat på grid med ett id för att få mitt grid lite annorlunda på history och about i förhållande till home. Lagt till grid i textrutorna där det ska ligga saker som text och bilder, samt använt grid areas för att placera dem där jag vill ha dem. Lagt till test bilder för historian och lagt dem på rätt plattser, lagt till grå streck som separerar varje bild i historian. Tagit bort repetetiv css för liknande objekt och gjort ändringar med hjälp av id istället. Däremot är meny alternativen 3 stycken lika classer då id verkar prioriteras och därmed funkar inte javascript när man lägger till en ny class till objekten.
+
+### Vad gick bra?
+Det mesta har gått bra,har gjort väldigt mycket.
+
+### Vad gick mindre bra? 
+Blev förvirrande att jobba med många liknande objekt då jag ibland ändrade på fel objekt. Löste problemet med att lägga till separata id istället.
+
+### Nästa gång? 
+Lägga till de riktiga bilderna till history sidan, text rutorna som ska ligga på de bilderna, träden på frammsidan
+
 ## 2018-01-23
 Lade till, linjerna till menyn som meny knapparna ska falla på, lade till transitions på allt samt transition delays så allt inte kommer samtidigt. Lade till första meny knappen.
 
