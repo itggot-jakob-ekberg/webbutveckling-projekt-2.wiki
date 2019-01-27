@@ -1,5 +1,18 @@
 Welcome to the webbutveckling-projekt-2 wiki!
 ## 2018-01-26
+Jag har lagt in text rutor för history sidan och anpassat hela sidan för desktop med media queries, samt fixat eventuella problem som jag hittat på vägen. Lagt in lite mer text för att fylla ut about tabben.
+
+### Vad gick bra?
+Det mesta gick bra då det var väldigt simpelt eftersom desktop versionen var väldigt lik mobil versionen.
+
+### Vad gick mindre bra? 
+Min header blev mindre på history sidan än på dem andra sidorna. Jag vet inte riktigt varför då alla 3 sidornas header hade exakt samma CSS. För att lösa problemet var jag tvungen att ändra på mitt grid, och alla delar i min header.
+
+### Nästa gång? 
+Inget nästa gång då jag är klar.
+
+
+## 2018-01-26
 Jag har redigerat/ritat/animerat bilderna/gifs som ska vara på history sidan sammt lagt in dem så de sitter på rätt plats. Jag har förminskat bilderna/gifs så de är naturlig storlek vid mobil och därmed slipper man ladda ner en för stor bild när man laddar in sidan. Jag har ändrat mina texttitel lådor från position absolute till position relative och ändrat den grid som är i article textrutorna på history och about så texttitel lådan inte puttar ner allt annat. Har också lagt till träd bilden på frammsidan så den ser ut som den ska.
 
 ### Vad gick bra?
